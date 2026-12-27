@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "GNN-DRL-Opt: feasibility-filtered graph policies for distribution-grid energy management"
+authors:
+  - family-names: Sattarkhan
+    given-names: Mohammad Hossein
+    affiliation: "Department of Industrial Engineering, Yazd University, Yazd, Iran"
+license: MIT
